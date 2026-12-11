@@ -1,0 +1,131 @@
+# ============================================================
+# QHT Lab Community Edition
+# Repository hygiene and sensitive data protection
+# ============================================================
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Packaging and distribution
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+*.whl
+pip-wheel-metadata/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.envrc
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
+credentials/
+credentials.json
+secrets.json
+api_keys.json
+.netrc
+.pypirc
+
+# Private data and research outputs
+/data/
+/storage/
+/research/
+/experiments/
+/reports/
+*.local.json
+*.local.toml
+*.local.yaml
+*.local.yml
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.db-wal
+*.db-shm
+
+# Logs and runtime artifacts
+*.log
+*.log.*
+logs/
+artifacts/
+outputs/
+checkpoints/
+*.pid
+*.trace
+*.prof
+
+# Tests and coverage
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+test-results/
+
+# Static analysis
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.pytype/
+
+# Editors and local assistant state
+.vscode/
+.idea/
+.vs/
+.history/
+.codex/
+.claude/
+.cursor/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files and backups
+tmp/
+temp/
+.cache/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.orig
+*~
+
+# ============================================================
+# End of file
+# ============================================================

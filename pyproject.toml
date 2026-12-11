@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qht-lab-community"
+version = "0.1.0a0"
+description = "Quran-inspired experimental framework for evidence-based reasoning, explainable decisions, policy enforcement, and audit integrity."
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+authors = [
+    { name = "Rachid Attia" }
+]
+
+keywords = [
+    "reasoning",
+    "evidence-based",
+    "explainable-ai",
+    "logical-inference",
+    "decision-making",
+    "policy-enforcement",
+    "audit",
+    "islamic-fintech",
+    "research",
+    "quran-inspired"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["qht", "qht.*"]
+namespaces = true
