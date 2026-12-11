@@ -309,7 +309,7 @@ If you find this project useful, consider:
 - Sharing the project with developers and researchers.
 - Reporting reproducible issues.
 - Providing constructive technical feedback.
-- Supporting its continued availability through sponsorship, when available.
+- Supporting its continued availability through [GitHub Sponsors](https://github.com/sponsors/migogamesstudio), once the sponsorship profile is approved and active.
 
 Sponsorship does not purchase investment advice, financial returns, religious certification, or guaranteed future development.
 
@@ -339,7 +339,7 @@ Morocco — Established in 2026.
 
 ## License
 
-Public distribution is subject to the accompanying LICENSE file once the release license has been finalized.
+QHT Lab Community Edition is licensed under the [Apache License 2.0](LICENSE). This license applies to the Community Edition; the original private research repository remains separate.
 
 ---
 
